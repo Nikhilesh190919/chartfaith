@@ -1,0 +1,155 @@
+{
+ "encounter_id": "E027",
+ "anchors": {
+  "admission": "2025-09-21",
+  "surgery": "2025-09-21",
+  "discharge": "2025-09-28"
+ },
+ "sentences": [
+  {
+   "id": "s01",
+   "section": "H&P",
+   "text": "Admission date: 09/21/2025."
+  },
+  {
+   "id": "s02",
+   "section": "H&P",
+   "text": "66-year-old man presents with OA."
+  },
+  {
+   "id": "s03",
+   "section": "H&P",
+   "text": "PMH significant for HTN and obesity."
+  },
+  {
+   "id": "s04",
+   "section": "H&P",
+   "text": "Allergic to NSAIDs (wheezing) and cephalosporins (rash)."
+  },
+  {
+   "id": "s05",
+   "section": "H&P",
+   "text": "Home medications: acetaminophen 1000 mg PO QID PRN, enoxaparin 80 mg SC QD, ciprofloxacin 750 mg PO twice daily."
+  },
+  {
+   "id": "s06",
+   "section": "H&P",
+   "text": "Reports cough; no change in cough since onset."
+  },
+  {
+   "id": "s07",
+   "section": "H&P",
+   "text": "Reports vomiting; no change in vomiting since onset."
+  },
+  {
+   "id": "s08",
+   "section": "H&P",
+   "text": "No diarrhea or nausea."
+  },
+  {
+   "id": "s09",
+   "section": "H&P",
+   "text": "Exam: left knee tenderness and swelling."
+  },
+  {
+   "id": "s10",
+   "section": "H&P",
+   "text": "Admission labs: INR 2.8, troponin 1.86 ng/mL."
+  },
+  {
+   "id": "s11",
+   "section": "H&P",
+   "text": "Admission labs: Cr 4.1 mg/dL."
+  },
+  {
+   "id": "s12",
+   "section": "H&P",
+   "text": "A/P: osteoarthritis, start APAP 1000 mg PO q6h PRN."
+  },
+  {
+   "id": "s13",
+   "section": "H&P",
+   "text": "A/P: cholelithiasis, start ondansetron 4 mg IV q8h PRN."
+  },
+  {
+   "id": "s14",
+   "section": "H&P",
+   "text": "A/P: deep vein thrombosis, start enoxaparin 80 mg SC daily."
+  },
+  {
+   "id": "s15",
+   "section": "Operative note",
+   "text": "Date of surgery: 09/21/2025."
+  },
+  {
+   "id": "s16",
+   "section": "Operative note",
+   "text": "L TKA performed on 2025-09-21 under general anesthesia."
+  },
+  {
+   "id": "s17",
+   "section": "Operative note",
+   "text": "EBL 20 mL, no intraoperative complications."
+  },
+  {
+   "id": "s18",
+   "section": "Progress note",
+   "text": "POD#1: no diarrhea; no nausea."
+  },
+  {
+   "id": "s19",
+   "section": "Progress note",
+   "text": "POD 2: no diarrhea."
+  },
+  {
+   "id": "s20",
+   "section": "Progress note",
+   "text": "POD#3: no nausea; reports vomiting."
+  },
+  {
+   "id": "s21",
+   "section": "MAR",
+   "text": "MAR 2025-09-21: ketorolac 30 mg IV q6h PRN given."
+  },
+  {
+   "id": "s22",
+   "section": "MAR",
+   "text": "MAR 2025-09-21: ondansetron 4 mg IV q8h PRN given."
+  },
+  {
+   "id": "s23",
+   "section": "Discharge plan",
+   "text": "Discharge date: 2025-09-28."
+  },
+  {
+   "id": "s24",
+   "section": "Discharge plan",
+   "text": "Discharge medications: APAP 1000 mg PO q6h PRN, ondansetron 4 mg IV q8h PRN, enoxaparin 80 mg SC daily, vancomycin 1 g IV q12h."
+  },
+  {
+   "id": "s25",
+   "section": "Discharge plan",
+   "text": "Discharge medications (continued): ciprofloxacin 750 mg PO BID, ketorolac 30 mg IV q6h PRN, glargine 40 units SC qHS."
+  },
+  {
+   "id": "s26",
+   "section": "Discharge plan",
+   "text": "Follow-up with cardiology on 2025-10-19."
+  },
+  {
+   "id": "s27",
+   "section": "Discharge plan",
+   "text": "Physical therapy recommended after discharge."
+  },
+  {
+   "id": "s28",
+   "section": "Discharge plan",
+   "text": "Return precautions reviewed with patient."
+  },
+  {
+   "id": "s29",
+   "section": "Discharge plan",
+   "text": "Condition at discharge: stable."
+  }
+ ]
+}

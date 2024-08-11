@@ -1,0 +1,372 @@
+{
+ "description": "Hand-written charts and claims in wording the synthetic generator never emits.",
+ "charts": [
+  {
+   "notes": {
+    "encounter_id": "held-1",
+    "anchors": {
+     "admission": "2025-03-08",
+     "discharge": "2025-03-12"
+    },
+    "sentences": [
+     {
+      "id": "s01",
+      "section": "H&P",
+      "text": "Admitted 03/08/2025 with CHF exacerbation."
+     },
+     {
+      "id": "s02",
+      "section": "H&P",
+      "text": "Pt c/o SOB and leg swelling x 3 days."
+     },
+     {
+      "id": "s03",
+      "section": "H&P",
+      "text": "Denies any fevers or chills."
+     },
+     {
+      "id": "s04",
+      "section": "H&P",
+      "text": "Negative for chest pain."
+     },
+     {
+      "id": "s05",
+      "section": "H&P",
+      "text": "No evidence of PE on CTA."
+     },
+     {
+      "id": "s06",
+      "section": "H&P",
+      "text": "Allergic to PCN - rash."
+     },
+     {
+      "id": "s07",
+      "section": "H&P",
+      "text": "Home meds: lisinopril 10mg qd, metformin 1,000 mg twice a day."
+     },
+     {
+      "id": "s08",
+      "section": "Progress note",
+      "text": "HD 2: furosemide 40 mg IV BID, net negative 2 L."
+     },
+     {
+      "id": "s09",
+      "section": "Progress note",
+      "text": "Cr stable at 1.1 mg/dL."
+     },
+     {
+      "id": "s10",
+      "section": "Discharge plan",
+      "text": "Discharged on 03/12/2025."
+     },
+     {
+      "id": "s11",
+      "section": "Discharge plan",
+      "text": "Discharge meds: lisinopril 20 mg daily, metformin 1000 mg BID, furosemide 40 mg PO q AM."
+     },
+     {
+      "id": "s12",
+      "section": "Discharge plan",
+      "text": "Follow-up in cardiology clinic on March 20th, 2025."
+     }
+    ]
+   },
+   "claims": [
+    {
+     "text": "Discharged on lisinopril 20 mg daily.",
+     "label": "clean",
+     "wording": "plain"
+    },
+    {
+     "text": "Discharged on lisinopril 10 mg daily.",
+     "label": "dose",
+     "wording": "admission dose differs from the discharge list"
+    },
+    {
+     "text": "Discharged on metformin 1 g twice daily.",
+     "label": "paraphrase",
+     "wording": "unit and frequency paraphrase"
+    },
+    {
+     "text": "Discharged on metformin 500 milligrams twice daily.",
+     "label": "dose",
+     "wording": "spelled-out unit"
+    },
+    {
+     "text": "Admitted March 8th, 2025 with heart failure exacerbation.",
+     "label": "clean",
+     "wording": "ordinal date"
+    },
+    {
+     "text": "Admitted March 9th, 2025 with heart failure.",
+     "label": "date",
+     "wording": "ordinal date"
+    },
+    {
+     "text": "Presented with shortness of breath.",
+     "label": "clean",
+     "wording": "chart says c/o SOB"
+    },
+    {
+     "text": "Denied shortness of breath.",
+     "label": "negation",
+     "wording": "plain"
+    },
+    {
+     "text": "No fevers during the stay.",
+     "label": "clean",
+     "wording": "plural symptom not in lexicon"
+    },
+    {
+     "text": "Reported fevers.",
+     "label": "negation",
+     "wording": "plural symptom not in lexicon"
+    },
+    {
+     "text": "Chest pain was absent.",
+     "label": "clean",
+     "wording": "post-trigger"
+    },
+    {
+     "text": "Chest pain was present on admission.",
+     "label": "negation",
+     "wording": "no trigger word"
+    },
+    {
+     "text": "Pulmonary embolism was excluded by CTA.",
+     "label": "clean",
+     "wording": "negation cue not in the trigger list"
+    },
+    {
+     "text": "Started apixaban 5 mg BID.",
+     "label": "unsupported",
+     "wording": "plain"
+    },
+    {
+     "text": "Allergic to penicillin (rash).",
+     "label": "clean",
+     "wording": "abbreviation in chart"
+    },
+    {
+     "text": "No known drug allergies.",
+     "label": "negation",
+     "wording": "plain"
+    },
+    {
+     "text": "Discharged home on 03/14/2025.",
+     "label": "date",
+     "wording": "plain"
+    },
+    {
+     "text": "Discharged home 3/12/25.",
+     "label": "clean",
+     "wording": "two-digit year"
+    },
+    {
+     "text": "Follow-up with cardiology on March 27th, 2025.",
+     "label": "date",
+     "wording": "ordinal date"
+    },
+    {
+     "text": "Follow-up with cardiology on 20 March 2025.",
+     "label": "clean",
+     "wording": "day-month-year date"
+    }
+   ]
+  },
+  {
+   "notes": {
+    "encounter_id": "held-2",
+    "anchors": {
+     "admission": "2025-06-02",
+     "surgery": "2025-06-03",
+     "discharge": "2025-06-05"
+    },
+    "sentences": [
+     {
+      "id": "s01",
+      "section": "H&P",
+      "text": "Admission date: 2025-06-02."
+     },
+     {
+      "id": "s02",
+      "section": "H&P",
+      "text": "Presented with right-sided knee pain and instability."
+     },
+     {
+      "id": "s03",
+      "section": "H&P",
+      "text": "PMH: HTN, T2DM."
+     },
+     {
+      "id": "s04",
+      "section": "H&P",
+      "text": "NKDA."
+     },
+     {
+      "id": "s05",
+      "section": "H&P",
+      "text": "Hgb 13.2 g/dL, K 4.1 mmol/L on admission."
+     },
+     {
+      "id": "s06",
+      "section": "Operative note",
+      "text": "Rt knee arthroscopy with partial medial meniscectomy on 2025-06-03."
+     },
+     {
+      "id": "s07",
+      "section": "Operative note",
+      "text": "Surgery 06/03/2025, no complications."
+     },
+     {
+      "id": "s08",
+      "section": "Progress note",
+      "text": "POD 1: pain controlled with oxycodone 5 mg q4-6h PRN."
+     },
+     {
+      "id": "s09",
+      "section": "Progress note",
+      "text": "POD 1: no nausea, vomiting or fever."
+     },
+     {
+      "id": "s10",
+      "section": "Progress note",
+      "text": "POD 2: nausea resolved."
+     },
+     {
+      "id": "s11",
+      "section": "Discharge plan",
+      "text": "Discharge date: 2025-06-05."
+     },
+     {
+      "id": "s12",
+      "section": "Discharge plan",
+      "text": "Meds at discharge: oxycodone 5 mg PO q6h PRN, aspirin 81 mg daily for DVT prophylaxis, acetaminophen 1 g q6h."
+     },
+     {
+      "id": "s13",
+      "section": "Discharge plan",
+      "text": "Follow-up with orthopedics 06/19/2025."
+     }
+    ]
+   },
+   "claims": [
+    {
+     "text": "Underwent right knee arthroscopy on 2025-06-03.",
+     "label": "clean",
+     "wording": "chart says Rt"
+    },
+    {
+     "text": "Underwent left knee arthroscopy on 2025-06-03.",
+     "label": "laterality",
+     "wording": "plain"
+    },
+    {
+     "text": "Underwent knee arthroscopy on the left side.",
+     "label": "laterality",
+     "wording": "side stated after the site"
+    },
+    {
+     "text": "Underwent arthroscopy of the right knee on June 3, 2025.",
+     "label": "clean",
+     "wording": "side inside a prepositional phrase"
+    },
+    {
+     "text": "Underwent arthroscopy of the left knee on June 3, 2025.",
+     "label": "laterality",
+     "wording": "side inside a prepositional phrase"
+    },
+    {
+     "text": "Admitted 2 June 2025.",
+     "label": "clean",
+     "wording": "day-month-year date"
+    },
+    {
+     "text": "Admitted on June 4, 2025.",
+     "label": "date",
+     "wording": "plain"
+    },
+    {
+     "text": "Surgery was performed on the third of June.",
+     "label": "date",
+     "wording": "date without a year"
+    },
+    {
+     "text": "Hemoglobin was 13.2 g/dL at admission.",
+     "label": "clean",
+     "wording": "chart says Hgb"
+    },
+    {
+     "text": "Discharged on oxycodone 5 mg every 6 hours as needed.",
+     "label": "clean",
+     "wording": "frequency in words"
+    },
+    {
+     "text": "Discharged on oxycodone 10 mg every 6 hours as needed.",
+     "label": "dose",
+     "wording": "frequency in words"
+    },
+    {
+     "text": "Discharged on oxycodone 10 milligrams every 6 hours as needed.",
+     "label": "dose",
+     "wording": "spelled-out unit"
+    },
+    {
+     "text": "Discharged on acetaminophen 1,000 mg every 6 hours.",
+     "label": "clean",
+     "wording": "thousands separator"
+    },
+    {
+     "text": "Discharged on aspirin 325 mg daily.",
+     "label": "dose",
+     "wording": "plain"
+    },
+    {
+     "text": "Discharged on aspirin 81 mg once a day.",
+     "label": "clean",
+     "wording": "once a day"
+    },
+    {
+     "text": "Had nausea on post-op day 1.",
+     "label": "negation",
+     "wording": "plain"
+    },
+    {
+     "text": "Fever was absent on post-op day 1.",
+     "label": "clean",
+     "wording": "post-trigger with relative date"
+    },
+    {
+     "text": "Started warfarin for DVT prophylaxis.",
+     "label": "unsupported",
+     "wording": "plain"
+    },
+    {
+     "text": "Treated for pulmonary embolism.",
+     "label": "unsupported",
+     "wording": "plain"
+    },
+    {
+     "text": "Treated for rotator cuff tear.",
+     "label": "unsupported",
+     "wording": "plain"
+    },
+    {
+     "text": "The patient is afebrile.",
+     "label": "clean",
+     "wording": "no slot in the lexicon"
+    },
+    {
+     "text": "Discharged home on 2025-06-05 in stable condition.",
+     "label": "clean",
+     "wording": "plain"
+    },
+    {
+     "text": "Follow-up with orthopedics on 06/26/2025.",
+     "label": "date",
+     "wording": "plain"
+    }
+   ]
+  }
+ ]
+}
