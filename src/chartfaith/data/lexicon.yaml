@@ -1,0 +1,185 @@
+# Bundled clinical lexicon. Names are matched case-insensitively; `abbr` entries are
+# matched case-sensitively because many (PE, CAP, ASA) are ordinary words in lower case.
+# Fields other than names (doses, freqs, drugs, sites, ranges) are used by the synthetic
+# data generator only.
+
+drugs:
+  metformin: {doses: [500, 850, 1000], unit: mg, freqs: [BID], route: PO}
+  lisinopril: {doses: [5, 10, 20, 40], unit: mg, freqs: [daily], route: PO}
+  atorvastatin: {doses: [10, 20, 40, 80], unit: mg, freqs: [daily, qHS], route: PO}
+  amlodipine: {doses: [2.5, 5, 10], unit: mg, freqs: [daily], route: PO}
+  diltiazem: {doses: [30, 60, 120], unit: mg, freqs: [QID, daily], route: PO}
+  metoprolol: {doses: [25, 50, 100], unit: mg, freqs: [BID], route: PO}
+  carvedilol: {doses: [3.125, 6.25, 12.5, 25], unit: mg, freqs: [BID], route: PO}
+  furosemide: {doses: [20, 40, 80], unit: mg, freqs: [daily, BID], route: PO}
+  hydrochlorothiazide: {abbr: [HCTZ], doses: [12.5, 25], unit: mg, freqs: [daily], route: PO}
+  losartan: {doses: [25, 50, 100], unit: mg, freqs: [daily], route: PO}
+  spironolactone: {doses: [25, 50], unit: mg, freqs: [daily], route: PO}
+  warfarin: {doses: [1, 2, 2.5, 5], unit: mg, freqs: [daily, qHS], route: PO}
+  apixaban: {doses: [2.5, 5], unit: mg, freqs: [BID], route: PO}
+  rivaroxaban: {doses: [15, 20], unit: mg, freqs: [daily], route: PO}
+  clopidogrel: {doses: [75], unit: mg, freqs: [daily], route: PO}
+  aspirin: {abbr: [ASA], doses: [81, 325], unit: mg, freqs: [daily], route: PO}
+  insulin glargine: {terms: [glargine], doses: [10, 20, 30, 40], unit: units, freqs: [qHS, daily], route: SC}
+  insulin lispro: {terms: [lispro], doses: [4, 6, 8, 12], unit: units, freqs: [TID], route: SC}
+  levothyroxine: {doses: [25, 50, 75, 100, 125, 150], unit: mcg, freqs: [daily], route: PO}
+  digoxin: {doses: [125, 250], unit: mcg, freqs: [daily], route: PO}
+  amiodarone: {doses: [200, 400], unit: mg, freqs: [daily, BID], route: PO}
+  prednisone: {doses: [20, 40, 60], unit: mg, freqs: [daily], route: PO}
+  methylprednisolone: {doses: [40, 125], unit: mg, freqs: [daily, q8h], route: IV}
+  albuterol: {doses: [2.5], unit: mg, freqs: ["q4h PRN", "q6h"], route: neb}
+  ipratropium: {doses: [0.5], unit: mg, freqs: [QID, q6h], route: neb}
+  tiotropium: {doses: [18], unit: mcg, freqs: [daily], route: INH}
+  ceftriaxone: {doses: [1, 2], unit: g, freqs: [daily], route: IV}
+  azithromycin: {doses: [250, 500], unit: mg, freqs: [daily], route: PO}
+  levofloxacin: {doses: [500, 750], unit: mg, freqs: [daily], route: PO}
+  ciprofloxacin: {doses: [250, 500, 750], unit: mg, freqs: [BID], route: PO}
+  vancomycin: {doses: [750, 1000, 1250], unit: mg, freqs: [q12h, q8h], route: IV}
+  piperacillin-tazobactam: {terms: [pip-tazo], doses: [3.375, 4.5], unit: g, freqs: [q6h, q8h], route: IV}
+  amoxicillin: {doses: [500, 875], unit: mg, freqs: [TID, BID], route: PO}
+  cephalexin: {doses: [250, 500], unit: mg, freqs: [QID], route: PO}
+  doxycycline: {doses: [100], unit: mg, freqs: [BID], route: PO}
+  nitrofurantoin: {doses: [100], unit: mg, freqs: [BID], route: PO}
+  metronidazole: {doses: [250, 500], unit: mg, freqs: [TID, q8h], route: PO}
+  acetaminophen: {abbr: [APAP], doses: [500, 650, 1000], unit: mg, freqs: ["q6h PRN", "q8h"], route: PO}
+  ibuprofen: {doses: [400, 600, 800], unit: mg, freqs: [TID, q8h], route: PO}
+  ketorolac: {doses: [15, 30], unit: mg, freqs: ["q6h PRN"], route: IV}
+  oxycodone: {doses: [5, 10], unit: mg, freqs: ["q4h PRN", "q6h PRN"], route: PO}
+  hydromorphone: {doses: [0.5, 1, 2], unit: mg, freqs: ["q4h PRN"], route: IV}
+  morphine: {doses: [2, 4], unit: mg, freqs: ["q4h PRN"], route: IV}
+  tramadol: {doses: [50], unit: mg, freqs: ["q6h PRN"], route: PO}
+  gabapentin: {doses: [100, 300, 600], unit: mg, freqs: [TID], route: PO}
+  pantoprazole: {doses: [20, 40], unit: mg, freqs: [daily], route: PO}
+  omeprazole: {doses: [20, 40], unit: mg, freqs: [daily], route: PO}
+  famotidine: {doses: [20, 40], unit: mg, freqs: [BID, daily], route: PO}
+  ondansetron: {doses: [4, 8], unit: mg, freqs: ["q8h PRN"], route: IV}
+  enoxaparin: {doses: [30, 40, 60, 80], unit: mg, freqs: [daily, BID], route: SC}
+  heparin: {doses: [5000], unit: units, freqs: [TID, q8h], route: SC}
+  potassium chloride: {abbr: [KCl], doses: [20, 40], unit: mEq, freqs: [daily, BID], route: PO}
+  sertraline: {doses: [25, 50, 100], unit: mg, freqs: [daily], route: PO}
+  escitalopram: {doses: [5, 10, 20], unit: mg, freqs: [daily], route: PO}
+  lorazepam: {doses: [0.5, 1], unit: mg, freqs: ["q8h PRN"], route: PO}
+  zolpidem: {doses: [5, 10], unit: mg, freqs: [qHS], route: PO}
+  allopurinol: {doses: [100, 300], unit: mg, freqs: [daily], route: PO}
+  tamsulosin: {doses: [0.4], unit: mg, freqs: [daily], route: PO}
+  cyanocobalamin: {terms: [vitamin B12], abbr: [B12], doses: [500, 1000], unit: mcg, freqs: [daily], route: PO}
+  folic acid: {doses: [1], unit: mg, freqs: [daily], route: PO}
+
+diagnoses:
+  community-acquired pneumonia: {terms: [pneumonia], abbr: [CAP], drugs: [ceftriaxone, azithromycin, levofloxacin]}
+  COPD exacerbation: {terms: [chronic obstructive pulmonary disease exacerbation], abbr: [AECOPD], drugs: [prednisone, albuterol, ipratropium]}
+  asthma exacerbation: {drugs: [albuterol, methylprednisolone, prednisone]}
+  congestive heart failure: {terms: [heart failure, decompensated heart failure], abbr: [CHF], drugs: [furosemide, carvedilol, spironolactone, lisinopril]}
+  acute kidney injury: {abbr: [AKI], drugs: [furosemide]}
+  urinary tract infection: {abbr: [UTI], drugs: [ceftriaxone, nitrofurantoin, ciprofloxacin]}
+  pyelonephritis: {drugs: [ceftriaxone, ciprofloxacin]}
+  cellulitis: {drugs: [cephalexin, doxycycline, vancomycin]}
+  atrial fibrillation: {terms: [a-fib], abbr: [AFib], drugs: [diltiazem, metoprolol, apixaban, amiodarone]}
+  pulmonary embolism: {abbr: [PE], drugs: [enoxaparin, apixaban, heparin]}
+  deep vein thrombosis: {abbr: [DVT], drugs: [enoxaparin, rivaroxaban]}
+  diabetic ketoacidosis: {abbr: [DKA], drugs: [insulin glargine, insulin lispro, potassium chloride]}
+  sepsis: {drugs: [vancomycin, piperacillin-tazobactam]}
+  acute pancreatitis: {drugs: [hydromorphone, ondansetron]}
+  cholecystitis: {drugs: [piperacillin-tazobactam, morphine]}
+  appendicitis: {drugs: [metronidazole, ceftriaxone]}
+  small bowel obstruction: {abbr: [SBO], drugs: [ondansetron, morphine]}
+  gastrointestinal bleed: {terms: [GI bleed], drugs: [pantoprazole]}
+  hypertensive urgency: {drugs: [amlodipine, lisinopril, losartan]}
+  NSTEMI: {terms: [non-ST elevation myocardial infarction], drugs: [aspirin, clopidogrel, atorvastatin, metoprolol, heparin]}
+  ischemic stroke: {abbr: [CVA], drugs: [aspirin, clopidogrel, atorvastatin]}
+  transient ischemic attack: {abbr: [TIA], drugs: [aspirin, clopidogrel]}
+  hyponatremia: {}
+  hyperkalemia: {}
+  anemia: {drugs: [cyanocobalamin, folic acid]}
+  diverticulitis: {drugs: [ciprofloxacin, metronidazole]}
+  nephrolithiasis: {terms: [kidney stone], drugs: [ketorolac, tamsulosin]}
+  hip fracture: {drugs: [oxycodone, enoxaparin, acetaminophen]}
+  osteoarthritis: {abbr: [OA], drugs: [ibuprofen, acetaminophen]}
+  rotator cuff tear: {drugs: [ibuprofen, tramadol]}
+  meniscal tear: {drugs: [ibuprofen, acetaminophen]}
+  inguinal hernia: {drugs: [acetaminophen, ibuprofen]}
+  carpal tunnel syndrome: {drugs: [ibuprofen]}
+  cataract: {}
+  bronchitis: {drugs: [azithromycin, albuterol]}
+  cholelithiasis: {drugs: [ondansetron]}
+  hypertension: {abbr: [HTN], chronic: true}
+  type 2 diabetes mellitus: {abbr: [T2DM], chronic: true, drugs: [metformin, insulin glargine]}
+  hyperlipidemia: {abbr: [HLD], chronic: true, drugs: [atorvastatin]}
+  GERD: {terms: [gastroesophageal reflux disease], chronic: true, drugs: [pantoprazole, omeprazole, famotidine]}
+  coronary artery disease: {abbr: [CAD], chronic: true, drugs: [aspirin, atorvastatin, metoprolol]}
+  chronic kidney disease: {abbr: [CKD], chronic: true}
+  hypothyroidism: {chronic: true, drugs: [levothyroxine]}
+  depression: {chronic: true, drugs: [sertraline, escitalopram]}
+  obesity: {chronic: true}
+  gout: {chronic: true, drugs: [allopurinol]}
+  insomnia: {chronic: true, drugs: [zolpidem]}
+
+symptoms:
+  chest pain: {}
+  fever: {}
+  cough: {}
+  shortness of breath: {terms: [dyspnea], abbr: [SOB]}
+  nausea: {}
+  vomiting: {}
+  diarrhea: {}
+  headache: {}
+  dizziness: {}
+  abdominal pain: {}
+  leg swelling: {terms: [leg edema]}
+  palpitations: {}
+  dysuria: {}
+  syncope: {}
+
+procedures:
+  knee arthroscopy: {site: knee, dx: [meniscal tear]}
+  shoulder arthroscopy: {site: shoulder, dx: [rotator cuff tear]}
+  total knee arthroplasty: {terms: [knee replacement], abbr: [TKA], site: knee, dx: [osteoarthritis]}
+  total hip arthroplasty: {terms: [hip replacement], abbr: [THA], site: hip, dx: [osteoarthritis, hip fracture]}
+  inguinal hernia repair: {site: inguinal, dx: [inguinal hernia]}
+  carpal tunnel release: {site: wrist, dx: [carpal tunnel syndrome]}
+  rotator cuff repair: {site: shoulder, dx: [rotator cuff tear]}
+  cataract extraction: {terms: [cataract surgery], site: eye, dx: [cataract]}
+
+sites:
+  knee: {terms: [knees]}
+  hip: {terms: [hips]}
+  shoulder: {terms: [shoulders]}
+  ankle: {terms: [ankles]}
+  wrist: {terms: [wrists]}
+  elbow: {terms: [elbows]}
+  hand: {terms: [hands]}
+  foot: {terms: [feet]}
+  leg: {terms: [lower extremity, legs]}
+  arm: {terms: [upper extremity, arms]}
+  eye: {terms: [eyes]}
+  ear: {terms: [ears]}
+  kidney: {terms: [kidneys]}
+  breast: {}
+  inguinal: {terms: [inguinal region, groin]}
+  flank: {}
+
+labs:
+  creatinine: {abbr: [Cr], unit: mg/dL, range: [0.6, 4.8], decimals: 1}
+  hemoglobin: {abbr: [Hgb, Hb], unit: g/dL, range: [6.5, 15.5], decimals: 1}
+  white blood cell count: {terms: [white count], abbr: [WBC], unit: K/uL, range: [3.0, 24.0], decimals: 1}
+  potassium: {abbr: ["K+"], unit: mmol/L, range: [2.9, 6.1], decimals: 1}
+  sodium: {abbr: [Na], unit: mmol/L, range: [120, 148], decimals: 0}
+  glucose: {unit: mg/dL, range: [60, 480], decimals: 0}
+  hemoglobin A1c: {terms: [HbA1c], abbr: [A1c], unit: "%", range: [5.2, 12.0], decimals: 1}
+  troponin: {unit: ng/mL, range: [0.01, 8.0], decimals: 2}
+  INR: {abbr: [INR], unit: "", range: [0.9, 4.5], decimals: 1}
+  BNP: {abbr: [BNP], unit: pg/mL, range: [50, 2500], decimals: 0}
+  lactate: {unit: mmol/L, range: [0.6, 6.0], decimals: 1}
+  platelets: {terms: [platelet count], abbr: [Plt], unit: K/uL, range: [40, 520], decimals: 0}
+  BUN: {abbr: [BUN], unit: mg/dL, range: [8, 90], decimals: 0}
+
+allergens:
+  penicillin: {abbr: [PCN], reactions: [rash, hives, anaphylaxis]}
+  sulfa: {terms: [sulfonamides, sulfa drugs], reactions: [rash, hives]}
+  latex: {reactions: [rash, itching]}
+  codeine: {reactions: [itching, rash]}
+  iodinated contrast: {terms: [IV contrast, contrast dye], reactions: [hives, rash]}
+  shellfish: {reactions: [hives, angioedema]}
+  NSAIDs: {terms: [NSAID], reactions: [wheezing, rash]}
+  cephalosporins: {reactions: [rash]}
+  erythromycin: {reactions: [rash, hives]}
