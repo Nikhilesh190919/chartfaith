@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>chartfaith report: {{ title }}</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; max-width: 920px; margin: 2rem auto; padding: 0 1rem; color: #1b1f24; }
+  h1 { font-size: 1.4rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .summary { background: #f6f8fa; padding: 1rem; border-radius: 6px; }
+  .v-SUPPORTED { background: #dafbe1; }
+  .v-CONTRADICTED { background: #ffd8d3; }
+  .v-UNSUPPORTED { background: #fff1c2; }
+  .v-UNVERIFIABLE { background: #e6e6f5; }
+  .summary span { padding: 1px 2px; border-radius: 3px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #d0d7de; vertical-align: top; }
+  .tag { font-weight: 600; padding: 1px 6px; border-radius: 3px; white-space: nowrap; }
+  .evidence { color: #57606a; font-size: 0.9em; }
+  code { background: #eaeef2; padding: 0 4px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>chartfaith report: {{ title }}</h1>
+<p>{{ counts.total }} claims: {{ counts.supported }} supported, {{ counts.contradicted }} contradicted,
+{{ counts.unsupported }} unsupported, {{ counts.unverifiable }} unverifiable.</p>
+
+<h2>Drafted summary</h2>
+<p class="summary">{% for seg in segments %}{% if seg.verdict %}<span class="v-{{ seg.verdict }}" title="{{ seg.label }}">{{ seg.text }}</span>{% else %}{{ seg.text }}{% endif %}{% endfor %}</p>
+
+<h2>Claims</h2>
+<table>
+<tr><th>#</th><th>Claim</th><th>Verdict</th><th>Why</th><th>Evidence</th></tr>
+{% for r in results %}
+<tr>
+  <td>{{ r.claim.id }}</td>
+  <td>{{ r.claim.text }}</td>
+  <td><span class="tag v-{{ r.verdict }}">{{ r.label }}</span>{% if r.model_judged %} <em>model_judged</em>{% endif %}</td>
+  <td>{{ r.detail }}</td>
+  <td class="evidence">{% for sid in r.evidence_ids %}<div><code>{{ sid }}</code> {{ sentence_text[sid] }}</div>{% endfor %}</td>
+</tr>
+{% endfor %}
+</table>
+</body>
+</html>
